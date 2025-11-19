@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Register Student</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Register Student</h1>
+
+  <div class="container">
+    <label for="regName">Name</label>
+    <input id="regName" type="text">
+
+    <label for="regUSN">USN</label>
+    <input id="regUSN" type="text">
+
+    <label for="regPass">Password</label>
+    <input id="regPass" type="password">
+
+    <button id="btnRegister">Create Account</button>
+
+    <p><a href="index.html">Back to Login</a></p>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('btnRegister').addEventListener('click', registerStudentAccount);
+  </script>
+</body>
+</html>

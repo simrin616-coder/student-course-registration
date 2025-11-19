@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Student Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Student Login</h1>
+
+  <div class="container">
+    <label for="loginUSN">USN</label>
+    <input id="loginUSN" type="text" placeholder="e.g. 1MS20CS001">
+
+    <label for="loginPass">Password</label>
+    <input id="loginPass" type="password" placeholder="password">
+
+    <button id="btnStudentLogin">Login</button>
+
+    <p>Don't have an account? <a href="register.html">Register here</a></p>
+    <p>Admin? <a href="admin.html">Admin Login</a></p>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('btnStudentLogin').addEventListener('click', studentLogin);
+  </script>
+</body>
+</html>

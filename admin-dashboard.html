@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Admin Dashboard</h1>
+
+  <div class="container">
+    <p>
+      <button id="btnAdminLogout">Logout</button>
+    </p>
+
+    <h3>Add Course (available to students after adding)</h3>
+    <input id="newCourse" placeholder="Course name">
+    <button id="btnAddCourse">Add Course</button>
+
+    <hr>
+
+    <h3>Pending Course Requests</h3>
+    <table>
+      <thead>
+        <tr><th>USN</th><th>Student</th><th>Course</th><th>Action</th></tr>
+      </thead>
+      <tbody id="pendingBody"></tbody>
+    </table>
+
+    <hr>
+
+    <h3>Stats: Approved per Course</h3>
+    <table>
+      <thead><tr><th>Course</th><th>Approved Count</th></tr></thead>
+      <tbody id="statsBody"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      ensureAdminLoggedIn();
+      document.getElementById('btnAddCourse').addEventListener('click', addCourse);
+      document.getElementById('btnAdminLogout').addEventListener('click', adminLogout);
+      loadPendingRequests();
+      loadStats();
+    });
+  </script>
+</body>
+</html>

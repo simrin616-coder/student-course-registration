@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Student Dashboard</h1>
+
+  <div class="container">
+    <p id="studentInfo">Loading...</p>
+
+    <h3>Available Courses</h3>
+    <div id="coursesContainer">Loading courses...</div>
+    <button id="btnRequest">Request Selected Courses</button>
+
+    <hr>
+    <h3>Your Requested Courses</h3>
+    <ul id="requestedList"></ul>
+
+    <h3>Your Approved Courses</h3>
+    <ul id="approvedList"></ul>
+
+    <p><button id="btnStudentLogout">Logout</button></p>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    // on page load for dashboard
+    window.addEventListener('DOMContentLoaded', () => {
+      ensureLoggedInStudent();
+      loadStudentDashboard();
+      document.getElementById('btnRequest').addEventListener('click', requestSelectedCourses);
+      document.getElementById('btnStudentLogout').addEventListener('click', studentLogout);
+    });
+  </script>
+</body>
+</html>

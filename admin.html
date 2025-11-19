@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Admin Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Admin Login</h1>
+
+  <div class="container">
+    <label for="adminUser">Username</label>
+    <input id="adminUser" type="text">
+
+    <label for="adminPass">Password</label>
+    <input id="adminPass" type="password">
+
+    <button id="btnAdminLogin">Login</button>
+
+    <p><a href="index.html">Student Login</a></p>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('btnAdminLogin').addEventListener('click', adminLogin);
+  </script>
+</body>
+</html>
